@@ -431,7 +431,7 @@
     }
     .toast.show { opacity: 1; }
   </style>
-</head>
+<link rel="manifest" href="manifest.json"><meta name="theme-color" content="#7c4dff"></head>
 <body>
 
   <!-- Clean Top Search -->
@@ -1056,5 +1056,5 @@
     renderDownloads();
     renderProfile();
   </script>
-</body>
+<script>if("serviceWorker" in navigator){navigator.serviceWorker.register("sw.js");}</script></body>
 </html>
